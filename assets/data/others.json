@@ -1,17 +1,8 @@
 {
  "v": 1,
  "chain": "worldchain",
- "updated": "2026-12-01T07:20:20.142Z",
+ "updated": "2026-12-05T00:21:07.000Z",
  "tokens": [
-  {
-   "address": "0x17a4e299d3b1615bab6d309ef1b99fb533fd10da",
-   "symbol": "OPENSI",
-   "name": "OpenSI",
-   "icon": "",
-   "pools": [
-    "0x7e3ab832e81ceb28559122cf40221f321c30eb6a"
-   ]
-  },
   {
    "address": "0x2b95960c04cb4b5b26a453af1c895728a5fb8bfb",
    "symbol": "FROGE",
@@ -82,15 +73,6 @@
    "icon": "",
    "pools": [
     "0x528b3cbc49e351e4b33d95095a86de729494c72a"
-   ]
-  },
-  {
-   "address": "0x948192ed46c7d3aef616454524f775aa9f1c66e2",
-   "symbol": "SCAM",
-   "name": "Scam Altman",
-   "icon": "",
-   "pools": [
-    "0x50e3a077744048d0dd7fecd168794afae57e72de"
    ]
   },
   {
