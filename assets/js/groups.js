@@ -33,10 +33,9 @@ window.TRACKER_GROUPS = [
     name: "VONDRAKEN",
     sprite: "dragon",
     chains: ["worldchain"],
-    wallets: [
-      "0x2635Cd0Fd22926874cE5889E921aA6348D7bf0d3",
-      "0xEC289894c7aa389Eec8b7019cc9dEb1Ce2dde1EA"
-    ]
+    locked: true,
+    walletCount: 2,
+    enc: {"v":1,"kdf":"PBKDF2-SHA256","iter":250000,"salt":"Oz6gYAuj9BecVqUZ1k+jug==","iv":"MDJ5y4ku7lMvYf/o","ct":"Ih1PGUvUecJuEOAkwCHzIm+1yZS0yms/ci1C0evfBqdS+caEVs4vn8mgOssECHs4/p6pxIskPKc0qrN5TJnN9bEkXi2ki2nBR3MXFbt753Li6zbW4/sIWUKX8QC1pSCEc4U6H9c1hlok7e1hmguL20TvWSghKKRqxKM2hlOkF9MZTBAbEz9uXFK6Nw0SZA=="}
   },
   {
     id: "travi",
